@@ -1,0 +1,17 @@
+{
+    # Global options
+    email {$ADMIN_EMAIL:admin@example.com}
+}
+
+{$DOMAIN_NAME:localhost} {
+    # Reverse proxy to the NestJS app
+    reverse_proxy app:3000
+
+    # Enable compression
+    encode zstd gzip
+
+    # Log requests
+    log {
+        output stdout
+    }
+}

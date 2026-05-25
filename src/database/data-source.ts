@@ -9,14 +9,15 @@ export const dataSourceOptions: DataSourceOptions & SeederOptions = {
   type: 'postgres',
   host: process.env.DB_HOST || 'localhost',
   port: parseInt(process.env.DB_PORT, 10) || 5432,
-  username: process.env.DB_USERNAME || 'postgres',
-  password: process.env.DB_PASSWORD || 'postgres',
-  database: process.env.DB_DATABASE || 'booking_db',
+  username: process.env.DB_USERNAME,
+  password: process.env.DB_PASSWORD,
+  database: process.env.DB_DATABASE,
   entities: ['dist/**/*.entity.js', 'src/**/*.entity.ts'],
   migrations: ['dist/database/migrations/*.js', 'src/database/migrations/*.ts'],
   seeds: ['dist/database/seeders/*.js', 'src/database/seeders/*.ts'],
   factories: ['dist/database/factories/*.js', 'src/database/factories/*.ts'],
-  synchronize: false,
+  synchronize: process.env.TYPEORM_SYNCHRONIZE === 'true',
+  logging: process.env.TYPEORM_LOGGING === 'true',
 };
 
 const dataSource = new DataSource(dataSourceOptions);
