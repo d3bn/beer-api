@@ -17,7 +17,7 @@ import {
   ApiParam,
 } from '@nestjs/swagger';
 import { BookmarksService, BookmarkResult } from './bookmarks.service';
-import { JwtAuthGuard } from '../../auth/guards/jwt-auth.guard';
+import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { Bookmark } from '../../entities/bookmark.entity';
 import { User } from '../../entities/user.entity';
 

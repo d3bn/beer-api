@@ -1,8 +1,8 @@
 import { Injectable } from '@nestjs/common';
 import { JwtService } from '@nestjs/jwt';
 import * as bcrypt from 'bcrypt';
-import { UsersService } from '../modules/users/users.service';
-import { User } from '../entities/user.entity';
+import { UsersService } from '../users/users.service';
+import { User } from '../../entities/user.entity';
 import { JwtPayload } from './strategies/jwt.strategy';
 
 @Injectable()
