@@ -6,6 +6,7 @@ import { AppService } from './app.service';
 import { dataSourceOptions } from './database/data-source';
 import { UsersModule } from './modules/users/users.module';
 import { AuthModule } from './auth/auth.module';
+import { BeersModule } from './modules/beers/beers.module';
 
 @Module({
   imports: [
@@ -29,6 +30,7 @@ import { AuthModule } from './auth/auth.module';
     }),
     UsersModule,
     AuthModule,
+    BeersModule,
   ],
   controllers: [AppController],
   providers: [AppService],
