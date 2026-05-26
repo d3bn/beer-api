@@ -11,7 +11,8 @@ export class BeersController {
   @Get()
   @ApiOperation({
     summary: 'List all available beers',
-    description: 'Public endpoint — no authentication required. Supports filtering by type and country, with pagination.',
+    description:
+      'Public endpoint — no authentication required. Supports filtering by type and country, with pagination.',
   })
   @ApiResponse({ status: 200, description: 'Paginated list of beers' })
   findAll(@Query() query: BeerQueryDto): Promise<PaginatedBeers> {

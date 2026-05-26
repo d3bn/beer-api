@@ -7,6 +7,7 @@ import { dataSourceOptions } from './database/data-source';
 import { UsersModule } from './modules/users/users.module';
 import { AuthModule } from './auth/auth.module';
 import { BeersModule } from './modules/beers/beers.module';
+import { BookmarksModule } from './modules/bookmarks/bookmarks.module';
 
 @Module({
   imports: [
@@ -31,6 +32,7 @@ import { BeersModule } from './modules/beers/beers.module';
     UsersModule,
     AuthModule,
     BeersModule,
+    BookmarksModule,
   ],
   controllers: [AppController],
   providers: [AppService],

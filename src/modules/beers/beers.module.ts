@@ -8,5 +8,6 @@ import { BeersController } from './beers.controller';
   imports: [TypeOrmModule.forFeature([Beer])],
   providers: [BeersService],
   controllers: [BeersController],
+  exports: [BeersService],
 })
 export class BeersModule {}
